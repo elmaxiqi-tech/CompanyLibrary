@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>公司信息管理系统</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>公司信息管理系统</h1>
+        
+        <!-- 搜索区域 -->
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="输入公司名称搜索">
+            <button id="search-btn">搜索</button>
+            <button id="reset-btn">重置</button>
+        </div>
+        
+        <!-- 公司列表区域 -->
+        <div class="company-list-container">
+            <h2>公司列表</h2>
+            <ul id="company-list">
+                <!-- 公司列表将通过 JavaScript 动态生成 -->
+            </ul>
+            
+            <!-- 分页控制 -->
+            <div class="pagination">
+                <button id="prev-btn" disabled>上一页</button>
+                <span id="page-info">第 1 页，共 1 页</span>
+                <button id="next-btn" disabled>下一页</button>
+            </div>
+        </div>
+        
+        <!-- 公司详情区域 -->
+        <div class="company-detail-container" id="company-detail">
+            <h2 id="detail-title">公司详情</h2>
+            <button id="close-detail">关闭</button>
+            <div id="detail-content">
+                <!-- 公司详情将通过 JavaScript 动态生成 -->
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
